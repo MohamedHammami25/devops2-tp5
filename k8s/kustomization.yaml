@@ -5,10 +5,11 @@ kind: Kustomization
 namespace: cours
 
 resources:
-  - namespace.yaml
-  - secret.yaml
-  - postgres.yaml
-  - strapi.yaml
+     - namespace.yaml
+     - secret.yaml
+     - postgres.yaml
+     - strapi.yaml
+     - front.yaml
 
 images:
   - name: cours-front
